@@ -1,0 +1,3 @@
+# Publish the standardized public application verification directory.
+include:
+  - .well-known
